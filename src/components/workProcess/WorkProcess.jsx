@@ -53,7 +53,7 @@ const WorkProcess = () => {
             <WorkSteps
               data={data}
               style={`mt-3 p-4 sm:p-8 bg-white aspect-auto sm:max-w-78 ${
-                data?.id % 2 == 0 ? "md:ms-3 md:mt-6 " : "xs:mb-6"
+                data?.id % 2 == 0 ? "md:ms-3 md:mt-6" : "xs:mb-6"
               }`}
               // style={`mt-3 p-4 sm:p-8 bg-white aspect-auto sm:max-w-78 md:ms-2`}
               key={data?.id}
